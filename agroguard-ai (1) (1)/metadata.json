@@ -1,0 +1,7 @@
+{
+  "name": "AgroGuard AI",
+  "description": "An AI-powered plant disease diagnosis tool helping farmers identify crop issues and find treatments instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
